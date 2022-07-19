@@ -1,13 +1,13 @@
-#Syscoin developers wiki by Static Age Solutions
+# Syscoin developers wiki by Static Age Solutions
 
 ##Aimed at developers looking to utilize CLI and/or Linux
 
-# Self hosting 
+### Self hosting 
 
-# Syscoin features
+### Syscoin features
 
-# UTXO chain guides
+### UTXO chain guides
 
-# NEVM chain guides
+### NEVM chain guides
 
-# Technical references
+### Technical references
