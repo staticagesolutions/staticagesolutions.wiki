@@ -1,6 +1,6 @@
 # Syscoin developers wiki by Static Age Solutions
 
-##Aimed at developers looking to utilize CLI and/or Linux
+## Aimed at developers looking to utilize CLI and/or Linux
 
 ### Self hosting 
 
